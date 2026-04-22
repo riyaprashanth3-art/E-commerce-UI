@@ -1,0 +1,26 @@
+p{
+    color:red;
+}
+h1{
+    color:blue;
+}
+h2{
+    color:green; 
+}
+body{
+    background-color:yellow;
+}
+img{
+    width: 200px;
+    height: auto;
+}
+#main-title{
+    text-align: center;
+    color: purple;
+}
+.profile-image{
+    display:block;
+    margin: 20px;
+    width: 200px;
+    border-radius: 50%;
+}
